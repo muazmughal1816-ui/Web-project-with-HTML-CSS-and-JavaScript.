@@ -1,0 +1,28 @@
+/* Core structure setup */
+body {
+  margin: 0;
+  background-color: #111;
+  color: #fff;
+  font-family: sans-serif;
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hidden starting state for reveal animation */
+.box {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), 
+              transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Active visible state when scrolled into view */
+.box.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
